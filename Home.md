@@ -2,7 +2,7 @@ Ce programme permet de chercher des duplication dans un programme. Il ne cherche
 
 Cette version est fonctionnelle mais est pour l'instant très rudimentaire. N'hésitez pas à donner votre feedback. 
 
-Le programme se trouve dans le répertoire ./dist: [once-0.0.1-beta.jar](https://github.com/sfauvel/once/blob/master/dist/once-0.0.1-beta.jar)
+Le programme se trouve dans le répertoire [./dist](https://github.com/sfauvel/once/tree/master/dist)
  
 Exécuter le programme avec la commande:
 java -jar ./once-0.0.1-beta.jar %SRC_DIR%
