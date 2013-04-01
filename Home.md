@@ -19,18 +19,19 @@ Taille:317 Longueur:2 Substitutions:1
 </pre>
 
 Explication du fichier de sortie
+
 Première ligne:
-	* Taille: nombre d'élément unitaire qui sont identiques
-	* Longueur: nombre de zone contenant la même structure
-	* Substitution: nombre d'éléments qui ont fait l'objet d'une substitution. O correspond à un copié/coller
+<li>Taille: nombre d'élément unitaire qui sont identiques</li>
+<li>Longueur: nombre de zone contenant la même structure</li>
+<li>Substitution: nombre d'éléments qui ont fait l'objet d'une substitution. 0 correspond à un copié/coller</li>
 
 Liste des zones dupliquées
-	* Pourcentage: pourcentage de la méthode qui est dupliqué
-	* Nombre de lignes: Le nombre de lignes dupliquées
-	* Emplacement de début: Nom du fichier et de la ligne de début
-	* Emplacement de fin: Nom du fichier et de la ligne de fin
-	* Nom de la méthode avec la ligne de début et de fin
+<li>Pourcentage: pourcentage de la méthode qui est dupliqué</li>
+<li>Nombre de lignes: Le nombre de lignes dupliquées</li>
+<li>Emplacement de début: Nom du fichier et de la ligne de début</li>
+<li>Emplacement de fin: Nom du fichier et de la ligne de fin</li>
+<li>Nom de la méthode avec la ligne de début et de fin</li>
 	
 Liste des substitutions
-	* Nombre de valeurs dfférentes
-	* Liste des valeurs qui ont fait l'objet d'une substitution
+<li>Nombre de valeurs dfférentes</li>
+<li>Liste des valeurs qui ont fait l'objet d'une substitution</li>
