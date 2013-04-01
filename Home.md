@@ -1,6 +1,6 @@
-Ce programme permet de chercher des duplication dans un programme. Il ne cherche pas les copier/coller mais les structures de code similaire. Il est capable de trouver du code identique même si les nom de variables, méthodes ou classes sont différents. 
+Ce programme permet de chercher les duplications dans un programme. Il ne cherche pas les copier/coller mais les structures de code similaires. Il est capable de trouver du code identique même si les noms de variables, méthodes ou classes sont différents. 
 
-Cette version est fonctionnelle mais est pour l'instant très rudimentaire. N'hésitez pas à donner votre feedback. 
+Cette version est fonctionnelle mais elle est pour l'instant très rudimentaire. N'hésitez pas à donner votre feedback. 
 
 Le programme se trouve dans le répertoire [./dist](https://github.com/sfauvel/once/tree/master/dist)
  
