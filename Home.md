@@ -8,7 +8,8 @@ Exécuter le programme avec la commande:
 java -jar ./once-0.0.1-beta.jar %SRC_DIR%
 
 La variable %SRC_DIR% correspond au répertoire contenant les sources à analyser.
-Un répertoire _result_ est créé et contient un fichier _once.txt_ contenant le résultat.
+Un répertoire _result_ est créé et contient un fichier _once.txt_ contenant le résultat. Ce fichier peut être copier/coller dans le Java Stack Trace Console d'Eclipse. Cela permet d'avoir les liens vers les zones de code.
+
 Le format de sortie est :
 
 <pre>
