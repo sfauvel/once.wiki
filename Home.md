@@ -11,24 +11,26 @@ La variable %SRC_DIR% correspond au répertoire contenant les sources à analyse
 Un répertoire result est créé et contient un fichier once.txt contenant le résultat.
 Le format de sortie est :
 
+<pre>
 Taille:317 Longueur:2 Substitutions:1
-  33% 207 lignes(ReportingImpl.java:1406) <-> (ReportingImpl.java:1476) display(1377 <-> 1584) 
-  32% 207 lignes(ReportingImpl.java:1478) <-> (ReportingImpl.java:1545) display(1377 <-> 1584) 
+  33% 207 lignes(ReportingImpl.java:1406) <-> (ReportingImpl.java:1476) display(1377 <-> 1584)
+  32% 207 lignes(ReportingImpl.java:1478) <-> (ReportingImpl.java:1545) display(1377 <-> 1584)
     2 valeurs: else, conn
+</pre>
 
 Explication du fichier de sortie
 Première ligne:
-	Taille: nombre d'élément unitaire qui sont identiques
-	Longueur: nombre de zone contenant la même structure
-	Substitution: nombre d'éléments qui ont fait l'objet d'une substitution. O correspond à un copié/coller
+	* Taille: nombre d'élément unitaire qui sont identiques
+	* Longueur: nombre de zone contenant la même structure
+	* Substitution: nombre d'éléments qui ont fait l'objet d'une substitution. O correspond à un copié/coller
 
 Liste des zones dupliquées
-	Pourcentage: pourcentage de la méthode qui est dupliqué
-	Nombre de lignes: Le nombre de lignes dupliquées
-	Emplacement de début: Nom du fichier et de la ligne de début
-	Emplacement de fin: Nom du fichier et de la ligne de fin
-	Nom de la méthode avec la ligne de début et de fin
+	* Pourcentage: pourcentage de la méthode qui est dupliqué
+	* Nombre de lignes: Le nombre de lignes dupliquées
+	* Emplacement de début: Nom du fichier et de la ligne de début
+	* Emplacement de fin: Nom du fichier et de la ligne de fin
+	* Nom de la méthode avec la ligne de début et de fin
 	
 Liste des substitutions
-	Nombre de valeurs dfférentes
-	Liste des valeurs qui ont fait l'objet d'une substitution
+	* Nombre de valeurs dfférentes
+	* Liste des valeurs qui ont fait l'objet d'une substitution
