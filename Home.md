@@ -13,6 +13,7 @@ java -jar ./once-0.0.1.jar
 On peut passer en paramètre le répertoire des sources à analyser:
 java -jar ./once-0.0.1.jar /usr/sfvl/prog/src/main/java
 
+## Fichier résultat
 Un répertoire _result_ est créé ainsi qu'un fichier _once.txt_ qui contient le résultat. 
 
 Le format de sortie est le suivant:
