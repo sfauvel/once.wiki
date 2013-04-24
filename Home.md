@@ -16,7 +16,7 @@ Le format de sortie est :
 Tokens number:317 Duplications number:2 Substitutions number:1
   33% 207/670 lines fr.sfvl.ReportingImpl.display 1380:5 <-> 1587:12
   32% 207/654 lines fr.sfvl.ReportingImpl.display 2352:7 <-> 2559:4
-    2 valeurs: else, conn
+    2 values: else, conn
 </pre>
 
 Explication du fichier de sortie
