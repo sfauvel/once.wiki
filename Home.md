@@ -2,15 +2,20 @@ Ce programme permet de chercher les duplications dans un programme. Il ne cherch
 
 Cette version est fonctionnelle mais elle est pour l'instant très rudimentaire. N'hésitez pas à donner votre feedback. 
 
-Le programme se trouve dans le répertoire [./dist](https://github.com/sfauvel/once/tree/master/dist)
- 
-Exécuter le programme avec la commande:
-java -jar ./once-0.0.1-beta.jar %SRC_DIR%
+## Démarrage rapide
+* Télécharger le fichier once.X.X.X.jar qui se trouve dans le répertoire [./dist](https://github.com/sfauvel/once/tree/master/dist)
+* Placer le fichier à la racine du répertoire de sources à analyser
+* Exécuter le programme avec la commande:
+java -jar ./once-0.0.1.jar
+* Le fichier de sortie est result/once.txt
 
-La variable %SRC_DIR% correspond au répertoire contenant les sources à analyser.
-Un répertoire _result_ est créé et contient un fichier _once.txt_ contenant le résultat. Ce fichier peut être copier/coller dans le Java Stack Trace Console d'Eclipse. Cela permet d'avoir les liens vers les zones de code.
+## Pour aller plus loin
+On peut passer en paramètre le répertoire des sources à analyser:
+java -jar ./once-0.0.1.jar /usr/sfvl/prog/src/main/java
 
-Le format de sortie est :
+Un répertoire _result_ est créé ainsi qu'un fichier _once.txt_ qui contient le résultat. 
+
+Le format de sortie est le suivant:
 
 <pre>
 Tokens number:317 Duplications number:2 Substitutions number:1
