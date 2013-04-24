@@ -41,4 +41,4 @@ Liste des zones dupliquées
 	
 Liste des substitutions
 <li>Nombre de valeurs dfférentes</li>
-<li>Liste des valeurs qui ont fait l'objet d'une substitution</li>
+<li>Liste des valeurs qui ont été substituées pour obtenir la redondance</li>
