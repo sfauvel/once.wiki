@@ -3,7 +3,7 @@ Ce programme permet de chercher les duplications dans un programme. Il ne cherch
 Cette version est fonctionnelle mais elle est pour l'instant très rudimentaire. N'hésitez pas à donner votre feedback. 
 
 ## Démarrage rapide
-* Télécharger le fichier [once-0.0.1.jar](http://ddata.over-blog.com/3/94/87/34//once-0.0.1.jar).
+* Télécharger le fichier [once-0.0.1.jar](http://ddata.over-blog.com/3/94/87/34//once-0.0.1.zip).
 * Placer le fichier à la racine du répertoire de sources à analyser
 * Exécuter le programme avec la commande:
 java -jar ./once-0.0.1.jar
