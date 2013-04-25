@@ -3,15 +3,15 @@ Ce programme permet de chercher les duplications dans un programme. Il ne cherch
 Cette version est fonctionnelle mais elle est pour l'instant très rudimentaire. N'hésitez pas à donner votre feedback. 
 
 ## Démarrage rapide
-* Télécharger le fichier [once-0.0.1.jar](http://ddata.over-blog.com/3/94/87/34//once-0.0.1.zip).
-* Placer le fichier à la racine du répertoire de sources à analyser
+* Télécharger le fichier [once-0.0.1.zip](http://ddata.over-blog.com/3/94/87/34//once-0.0.1.zip).
+* Dézipper le fichier à la racine du répertoire de sources à analyser
 * Exécuter le programme avec la commande:
-java -jar ./once-0.0.1.jar
+java -jar once-0.0.1.jar
 * Le fichier de sortie est result/once.txt
 
 ## Pour aller plus loin
 On peut passer en paramètre le répertoire des sources à analyser:
-java -jar ./once-0.0.1.jar /usr/sfvl/prog/src/main/java
+java -jar once-0.0.1.jar /usr/sfvl/prog/src/main/java
 
 ## Fichier résultat
 Un répertoire _result_ est créé ainsi qu'un fichier _once.txt_ qui contient le résultat. 
