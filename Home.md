@@ -1,13 +1,11 @@
-Ce programme permet de chercher les duplications dans un programme. Il ne cherche pas les copier/coller mais les structures de code similaires. Il est capable de trouver du code identique même si les noms de variables, méthodes ou classes sont différents. 
+Ce programme permet de chercher les duplications dans un programme. Il ne cherche pas les copier/coller mais des structures de code similaires. Il est capable de trouver du code identique même si les noms de variables, méthodes ou classes sont différents. 
 
 Cette version est fonctionnelle mais elle est pour l'instant très rudimentaire. N'hésitez pas à donner votre feedback. 
 
 ## Démarrage rapide
-* Télécharger le fichier [once-core-0.0.2-20130917.195157-1-jar-with-dependencies.jar](http://repository-sfauvel.forge.cloudbees.com/snapshot/fr/sf/once/once-core/0.0.2-SNAPSHOT/once-core-0.0.2-20130917.195157-1-jar-with-dependencies.jar).
-* Dézipper le fichier à la racine du répertoire de sources à analyser
-* Exécuter le programme avec la commande:
-java -jar once-core-0.0.2-20130917.195157-1-jar-with-dependencies.jar
-* Le fichier de sortie est result/once.txt
+* Aller dans le répertoire releases: https://github.com/sfauvel/once/releases/latest/
+* Télécharger le fichier once-ihm-v[VERSION].jar
+* Exécuter le programme avec la commande: java -jar once-ihm-v[VERSION].jar
 
 ## Pour aller plus loin
 On peut passer en paramètre le répertoire des sources à analyser:
